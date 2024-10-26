@@ -114,12 +114,12 @@ If you need to be able to use a mouse for a particular game, do the following:
 1. Hit right and scroll down to the Save button and hit the A button.  This will save this configuration as the default configuration for that particular game when it's loaded.
 
 **Daphne (Hypseus)**
-- 1: Coin
+- Select: Coin
 - Start: Start game
 - A: Button 1
 - B: Button 2
 - Y: Button 3
-- R2: Pause
+- R1: Pause
 - 1+Start: Exit Daphne
 
 **For Drastic (NDS emulator)**
