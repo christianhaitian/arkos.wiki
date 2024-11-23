@@ -37,7 +37,7 @@
 35. [How do I Host, Join, or Spectate an Adhoc (local) Netplay session?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rgb20pro#q-how-do-i-host-join-or-spectate-an-adhoc-local-netplay-session)
 36. [What is Game Share?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rgb20pro#q--what-is-game-share)
 37. [How do I use the governor (performance) setting for systems and games?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rgb20pro#q-how-do-i-use-the-governor-performance-setting-for-systems-and-games)
-38. [Can I change or turn off the LED during sleep?]
+38. [Can I change or turn off the LED during sleep?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---rgb20pro#q-can-i-change-or-turn-off-the-led-during-sleep)
 
 
 ## Q. How do I configure my wifi connection in ArkOS?
