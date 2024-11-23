@@ -524,7 +524,7 @@ Ex. GBA .srm files and .state files would be saved in /roms/gba.
 If its savedata dlc: place it in the SAVEDATA folder. If its a game data DLC: place it in the GAME folder
 
 ## Q. How does the low battery LED indicator work?
-### A. When the battery is less than 20 percent, the Red LED will illuminate.  When the battery level is less than 10 percent, the Red LED will flash.
+### A. When the battery is less than or equal to 20 percent, the Red LED will illuminate.  When the battery level is less than or equal to 10 percent, the Red LED will flash.  When charging the unit while on, the Green LED will be on.  If the battery capacity is less than 90 percent, the Red LED will be on with the Green LED while charging.
 
 ## Q. I've added the roms to the appropriate folder, but once I put the SD card inside the console it doesn't seem to find my roms.
 ### A. Check the following:
