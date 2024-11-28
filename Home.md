@@ -141,8 +141,8 @@ It is based on Ubuntu 19.10 and has both a 64 bit and 32 bit userspace to offer 
 **RG353M** - [GDrive](https://drive.google.com/file/d/1ip7V7ruuBX8ZzwyezuXwQaj3Wz4FoUKa/view?usp=sharing) | [Mega](https://mega.nz/file/6IYjWSLJ#HdmhzzIz5w6nM7QoenAuHCMY5B1SutYZM78pP8pXUAg) | (Updated 09/29/2024) MD5:B1DDB6BF73B8A08FDFC5AD6F29297932
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rg353m-changelog) | [RG353M - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG353M)
 
-**RGB20 Pro** - [GDrive-Coming Soon]() | [Mega-Coming Soon]() | (Updated TBD) MD5:N/A
- | [Changelog]() | [RGB20 Pro - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RGB20PRO)
+**RGB20 Pro** - [GDrive](https://drive.google.com/file/d/1SpgTUKD6lisAR-Y4C3b0lZEUauCA0bEU/view?usp=sharing) | [Mega](https://mega.nz/file/bAoBXYBZ#9tTVYA70m3Fbyjo9iH92pD09nD9zHLvA4Ou1KZmx9PU) | (Updated 11/27/2024) MD5:CCEA64EAA2A2DD52702C6CEC740BDF40
+ | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rgb20pro-changelog) | [RGB20 Pro - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RGB20PRO)
 
 **RGB30** - [GDrive](https://drive.google.com/file/d/1o06qYOxI0S_yRp9EhNf3_oysJEiQpKt-/view?usp=sharing) | [Mega](https://mega.nz/file/vBhB0D4A#tPdn9SQ90BsIOoOOreZZUtH6IcSbow6snivt5d6cIY8) | (Updated 09/29/2024) MD5:735B163575D53FEF7F1CF57D6DC0BC1E
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rgb30-changelog) | [RGB30 - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RGB30)
