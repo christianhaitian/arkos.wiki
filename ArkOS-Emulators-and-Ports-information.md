@@ -346,7 +346,7 @@ Extensions: .bin .BIN .int .INT .zip .ZIP .7z .7Z \
 Bios: exec.bin, grom.bin
 
 ### Java (FreeJ2ME) (Coming Soon!)
-Emulator: **[lr-freej2me](https://github.com/hex007/freej2me)** [lr-freej2me-plus](https://github.com/TASEmulators/freej2me-plus) \
+Emulator: ([lr-freej2me](https://github.com/hex007/freej2me)) [lr-freej2me-plus](https://github.com/TASEmulators/freej2me-plus) \
 Rom Folder: j2me \
 Extensions: .jar .JAR \
 Bios: NONE \
