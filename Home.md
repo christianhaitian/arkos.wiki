@@ -5,7 +5,7 @@ Welcome to the ArkOS wiki </H1>
 
 <p align="center"><img width="200" height="100" src="https://github.com/christianhaitian/arkos/raw/main/devices/ArkOSLogoOreoTransparent.bmp">
 </p>
-<p align="center"><img width="540" height="380" src="https://github.com/christianhaitian/arkos/raw/main/pics/gamemix.gif">
+<p align="center"><img width="540" height="380" src="https://github.com/christianhaitian/arkos/raw/main/pics/gamemix2.gif">
 </p>
 
 The overarching goals of ArkOS is as follows:
