@@ -345,13 +345,13 @@ Rom Folder: intellivision \
 Extensions: .bin .BIN .int .INT .zip .ZIP .7z .7Z \
 Bios: exec.bin, grom.bin
 
-### Java (FreeJ2ME) (Coming Soon!)
+### Java (FreeJ2ME)
 Emulator: ([lr-freej2me](https://github.com/hex007/freej2me)) [lr-freej2me-plus](https://github.com/TASEmulators/freej2me-plus) \
 Rom Folder: j2me \
 Extensions: .jar .JAR \
 Bios: NONE \
 Notes:
-- You also need to provide the [Azul opensource Java jdk](https://cdn.azul.com/zulu-embedded/bin/zulu11.48.21-ca-jdk11.0.11-linux_aarch64.tar.gz) in the j2me/jdk folder.  It must be the file named zulu11.48.21-ca-jdk11.0.11-linux_aarch64.tar.gz.  If one is not provided, the initial launch of the emulator will attempt to downloaad and install it automatically.
+- You also need to provide the [Azul opensource Java jdk](https://cdn.azul.com/zulu-embedded/bin/zulu11.48.21-ca-jdk11.0.11-linux_aarch64.tar.gz) in the j2me/jdk folder.  It must be the file named zulu11.48.21-ca-jdk11.0.11-linux_aarch64.tar.gz.  If one is not provided, the initial launch of the emulator will attempt to download and install it automatically.
 - Some java games may not run well or at all.  
 - Doom RPG seems to run best with the resolution set to 128x160 in the core options.
 - FreeJ2ME-Plus seems to have better support for audio tracks over FreeJ2ME and some games seems to run on that core that don't on the FreeJ2ME like DopeWars.
