@@ -356,7 +356,7 @@ Notes:
 - Doom RPG seems to run best with the resolution set to 128x160 in the core options.
 - FreeJ2ME-Plus seems to have better support for audio tracks over FreeJ2ME and some games seems to run on that core that don't on the FreeJ2ME like DopeWars.
 
-### Love2d
+### Love2d (Deprecated-No longer supported)
 Emulator: [love2d version 11.4](https://github.com/love2d/love) \
 Rom Folder: love2d \
 Extensions: .love .LOVE \
