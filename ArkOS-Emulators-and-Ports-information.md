@@ -174,6 +174,13 @@ Rom Folder: atarixegs \
 Extensions: .bin .BIN .rom .ROM .xex .XEX .zip .ZIP  \
 Bios: ATARIXL.ROM and ATARIBAS.ROM 
 
+### Cave Story (Coming Soon!)
+Emulator: [lr-doukutsu-rs](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev) \
+Rom Folder: cavestory \
+Extensions: .dll .DLL .exe .EXE .so .SO  \
+Bios: None
+Notes: See [Here](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev#supported-game-editions-and-data-file-acquisition-guides) for supported game editions and data file acquisition guides
+
 ### CDi (Available for the RK3566 devices such as the RG353M Only)
 Emulator: [lr-same_cdi](https://docs.libretro.com/library/same_cdi/) \
 Rom Folder: cdimono1 \
