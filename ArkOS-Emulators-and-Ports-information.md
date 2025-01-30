@@ -178,7 +178,7 @@ Bios: ATARIXL.ROM and ATARIBAS.ROM
 Emulator: [lr-doukutsu-rs](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev) \
 Rom Folder: cavestory \
 Extensions: .dll .DLL .exe .EXE .so .SO  \
-Bios: None
+Bios: None \
 Notes: See [Here](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev#supported-game-editions-and-data-file-acquisition-guides) for supported game editions and data file acquisition guides
 
 ### CDi (Available for the RK3566 devices such as the RG353M Only)
