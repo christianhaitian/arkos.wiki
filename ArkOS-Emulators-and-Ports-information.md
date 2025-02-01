@@ -174,7 +174,7 @@ Rom Folder: atarixegs \
 Extensions: .bin .BIN .rom .ROM .xex .XEX .zip .ZIP  \
 Bios: ATARIXL.ROM and ATARIBAS.ROM 
 
-### Cave Story (Coming Soon!)
+### Cave Story
 Emulator: [lr-doukutsu-rs](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev) \
 Rom Folder: cavestory \
 Extensions: .dll .DLL .exe .EXE .so .SO  \
