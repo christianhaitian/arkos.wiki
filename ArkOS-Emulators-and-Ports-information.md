@@ -856,7 +856,7 @@ Extensions: .vb .VB .vboy .VBOY .zip .zip .7z .7Z \
 Bios: None
 
 ### Visual Novel games engine (ONScripter)
-Emulator: [lr-onscripter](https://github.com/iyzsong/onscripter-libretro) \
+Emulator: ([lr-onscripter](https://github.com/iyzsong/onscripter-libretro)) [lr-onsyuri](https://github.com/YuriSizuku/OnscripterYuri) \
 Rom Folder: onscripter \
 Extensions: .dat .DAT .txt .TXT \
 Bios: None
