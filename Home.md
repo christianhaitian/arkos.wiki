@@ -132,22 +132,22 @@ It is based on Ubuntu 19.10 and has both a 64 bit and 32 bit userspace to offer 
 **CHI** - [GDrive](https://drive.google.com/file/d/1KGaufjgu-g6C38KHaqpBOLl7cYGXfKk8/view?usp=sharing) | [Mega](https://mega.nz/file/fN5VGCQS#hFWq3m-1IXBrZJt48C6uFRfS48ozZeDS23osTxZygKI) | (Updated 12/24/2024) MD5:BC591AC69F579DB02C6296667876C2AB
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/chi-changelog) | [CHI - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---CHI)
 
-**RG503** - [GDrive](https://drive.google.com/file/d/1qSEhoKqYdCdfRRUj8tO5zQCBYLcQkwf2/view?usp=sharing) | [Mega](https://mega.nz/file/SM4WSaQD#eddUK7rDdMgzhDedsRG4kmtIpU-hMmwR13Qs1_yn_AI) | (Updated 09/29/2024) MD5:419C95D4A9C165F98B8CF5A1AF610533
+**RG503** - [GDrive](https://drive.google.com/file/d/1uSX2-xrhUUPjGEjhcT4cJMeCuvZWKJj9/view?usp=sharing) | [Mega](https://mega.nz/file/iZxA1IiS#dB9nmILAkZGxsWa_2Phtmd1gV7zOmauv4devKNXFvOE) | (Updated 02/01/2025) MD5:AD76FAC6ED5120B8AAFF52D469C24423
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rg503-changelog) | [RG503 - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG503)
 
-**RG353V/RG353VS** - [GDrive](https://drive.google.com/file/d/1B_Hkiyht40JV6pUZjMKTr1O8gHEDfisM/view?usp=sharing) | [Mega](https://mega.nz/file/yZ4VDQ6b#2jT6tMz3UeuU7Hx0H9r9ESsBUpV8xV_QTmt2DCD3hAI) | (Updated 09/29/2024) MD5:31316B390D545171CB13DB88F72250C8
+**RG353V/RG353VS** - [GDrive](https://drive.google.com/file/d/1YwkVsYym0f-w0mcurfoBr8LOH_2aFPS8/view?usp=sharing) | [Mega](https://mega.nz/file/WNwywJwS#0b8i9wq8UVRmPzVzSiRiV3e-0_Yv1RrvrJEQKumX6-M) | (Updated 02/01/2025) MD5:B58ECC10F43DFEC9AA4B5B02330D9F48
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rg353v-changelog) | [RG353V - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG353V)
 
-**RG353M** - [GDrive](https://drive.google.com/file/d/1ip7V7ruuBX8ZzwyezuXwQaj3Wz4FoUKa/view?usp=sharing) | [Mega](https://mega.nz/file/6IYjWSLJ#HdmhzzIz5w6nM7QoenAuHCMY5B1SutYZM78pP8pXUAg) | (Updated 09/29/2024) MD5:B1DDB6BF73B8A08FDFC5AD6F29297932
+**RG353M** - [GDrive](https://drive.google.com/file/d/1_SwIhe8wducTWr5qkCa-L9eddaLR8v4P/view?usp=sharing) | [Mega](https://mega.nz/file/TFgiWTAY#Higww5k9GLM3XM24q6mbzzW38b9wnlIppg6QowYNCO8) | (Updated 02/01/2025) MD5:64AC6E31774A45B03AC079E3D6C79DEF
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rg353m-changelog) | [RG353M - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG353M)
 
 **RGB20 Pro** - [GDrive](https://drive.google.com/file/d/1SpgTUKD6lisAR-Y4C3b0lZEUauCA0bEU/view?usp=sharing) | [Mega](https://mega.nz/file/bAoBXYBZ#9tTVYA70m3Fbyjo9iH92pD09nD9zHLvA4Ou1KZmx9PU) | (Updated 11/27/2024) MD5:CCEA64EAA2A2DD52702C6CEC740BDF40
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rgb20pro-changelog) | [RGB20 Pro - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RGB20PRO)
 
-**RGB30** - [GDrive](https://drive.google.com/file/d/1o06qYOxI0S_yRp9EhNf3_oysJEiQpKt-/view?usp=sharing) | [Mega](https://mega.nz/file/vBhB0D4A#tPdn9SQ90BsIOoOOreZZUtH6IcSbow6snivt5d6cIY8) | (Updated 09/29/2024) MD5:735B163575D53FEF7F1CF57D6DC0BC1E
+**RGB30** - [GDrive](https://drive.google.com/file/d/1SxImx0bQZ_Ju0JBbbpSFsrapHz7IkPL4/view?usp=sharing) | [Mega](https://mega.nz/file/yAJ1nLCA#6KV6N0Q55uYssvCqX-QP8DM4PGnh2Ry5Vzmh6Gp0o1s) | (Updated 02/01/2025) MD5:6CB85A0925146D377EDF2A52EA4A3232
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rgb30-changelog) | [RGB30 - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RGB30)
 
-**RK2023** - [GDrive](https://drive.google.com/file/d/1CoJm0PuFXB-fblG7wc54dwaADdvMeJU0/view?usp=sharing) | [Mega](https://mega.nz/file/HBgHzCJZ#tVnYObFVvddmAvd-k42daWEh9yqrIhZ2fKaCfXJxd8o) | (Updated 09/29/2024) MD5:69F7E2420924FA88BA1F57B467578BFD
+**RK2023** - [GDrive](https://drive.google.com/file/d/1SkiEj7-fo6BW-Ip2-5Y2jqpMGf-sdwfG/view?usp=sharing) | [Mega](https://mega.nz/file/CF4nzIZa#3cfyMcGKxf1_Z7sxiFZnFKM_7kQ5dtsj1J5adkFOB7k) | (Updated 02/01/2025) MD5:DB726DC06A208CEC77C35C7958F05BAC
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rk2023-changelog) | [RK2023 - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RK2023)
 
 **RG351V** - [GDrive](https://drive.google.com/file/d/1bDsWLzSR--js8esYoFm9FoEleA9Dzeal/view?usp=sharing) | [Mega](https://mega.nz/file/SMpzTZZR#iJrAVd_M9KPqP_7GAKiQmJBlBKErBC3yLBktP1Z8Qgs) | (Updated 12/24/2024) MD5:1D94A24F27E270EA769DA6EB44C9AA03
