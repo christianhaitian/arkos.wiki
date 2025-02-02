@@ -141,7 +141,7 @@ It is based on Ubuntu 19.10 and has both a 64 bit and 32 bit userspace to offer 
 **RG353M** - [GDrive](https://drive.google.com/file/d/1_SwIhe8wducTWr5qkCa-L9eddaLR8v4P/view?usp=sharing) | [Mega](https://mega.nz/file/TFgiWTAY#Higww5k9GLM3XM24q6mbzzW38b9wnlIppg6QowYNCO8) | (Updated 02/01/2025) MD5:64AC6E31774A45B03AC079E3D6C79DEF
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rg353m-changelog) | [RG353M - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RG353M)
 
-**RGB20 Pro** - [GDrive](https://drive.google.com/file/d/1SpgTUKD6lisAR-Y4C3b0lZEUauCA0bEU/view?usp=sharing) | [Mega](https://mega.nz/file/bAoBXYBZ#9tTVYA70m3Fbyjo9iH92pD09nD9zHLvA4Ou1KZmx9PU) | (Updated 11/27/2024) MD5:CCEA64EAA2A2DD52702C6CEC740BDF40
+**RGB20 Pro** - [GDrive](https://drive.google.com/file/d/1y1-89TtFrKaXP56s9PAkA2HNAKBjaVIR/view?usp=sharing) | [Mega](https://mega.nz/file/jcQ0FCRA#tY9XtVZgE3sMBYd70GAxXpEB5oXdnL4DTwg_MUBQv2I) | (Updated 02/01/2025) MD5:CA984C005AFC2931A91462DF6EB4770F
  | [Changelog](https://github.com/christianhaitian/arkos/raw/main/changelogs/rgb20pro-changelog) | [RGB20 Pro - FAQ](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RGB20PRO)
 
 **RGB30** - [GDrive](https://drive.google.com/file/d/1SxImx0bQZ_Ju0JBbbpSFsrapHz7IkPL4/view?usp=sharing) | [Mega](https://mega.nz/file/yAJ1nLCA#6KV6N0Q55uYssvCqX-QP8DM4PGnh2Ry5Vzmh6Gp0o1s) | (Updated 02/01/2025) MD5:6CB85A0925146D377EDF2A52EA4A3232
