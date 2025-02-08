@@ -174,6 +174,12 @@ Rom Folder: atarixegs \
 Extensions: .bin .BIN .rom .ROM .xex .XEX .zip .ZIP  \
 Bios: ATARIXL.ROM and ATARIBAS.ROM 
 
+### BBC Micro
+Emulator: [lr-b2](https://github.com/zoltanvb/b2-libretro)
+Rom Folder: bbcmicro \
+Extensions: .dsd .DSD .ssd .SSD \
+Bios: None
+
 ### Cave Story
 Emulator: [lr-doukutsu-rs](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev) \
 Rom Folder: cavestory \
