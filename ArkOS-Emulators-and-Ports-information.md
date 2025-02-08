@@ -175,7 +175,7 @@ Extensions: .bin .BIN .rom .ROM .xex .XEX .zip .ZIP  \
 Bios: ATARIXL.ROM and ATARIBAS.ROM 
 
 ### BBC Micro
-Emulator: [lr-b2](https://github.com/zoltanvb/b2-libretro)
+Emulator: [lr-b2](https://github.com/zoltanvb/b2-libretro) \
 Rom Folder: bbcmicro \
 Extensions: .dsd .DSD .ssd .SSD \
 Bios: None
