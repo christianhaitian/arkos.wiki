@@ -178,7 +178,11 @@ Bios: ATARIXL.ROM and ATARIBAS.ROM
 Emulator: [lr-b2](https://github.com/zoltanvb/b2-libretro) \
 Rom Folder: bbcmicro \
 Extensions: .dsd .DSD .ssd .SSD \
-Bios: None
+Bios: None \
+Notes: 
+  - The core is in a beta state as of 2/8/2025. Many games do run and work fairly well. 
+  - Controls need to be set per game via core options.
+  - The core currently requires a 400MB swapfile to be created and enabled before it can run.  This is done automatically on first launch of the emulator.
 
 ### Cave Story
 Emulator: [lr-doukutsu-rs](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev) \
