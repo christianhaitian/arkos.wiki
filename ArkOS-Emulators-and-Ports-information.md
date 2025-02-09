@@ -182,7 +182,7 @@ Bios: None \
 Notes: 
   - The core is in a beta state as of 2/8/2025. Many games do run and work fairly well. 
   - Controls need to be set per game via core options.
-  - The core currently requires a 400MB swapfile to be created and enabled before it can run.  This is done automatically on first launch of the emulator.
+  - ~~The core currently requires a 400MB swapfile to be created and enabled before it can run.  This is done automatically on first launch of the emulator.~~ Resolved as of 02-09-2025
 
 ### Cave Story
 Emulator: [lr-doukutsu-rs](https://github.com/DrGlaucous/doukutsu-rs-nm/tree/retroarch-dev) \
