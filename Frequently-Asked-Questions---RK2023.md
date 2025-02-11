@@ -651,3 +651,55 @@ Note the hierarchy of the governor settings is as follows:
 
 * Per game takes precedence over emulator and global.
 * Per emulator takes precedence over global.
+
+## Q. How do I add and enable a rumble (vibration) motor to my unit?
+### A. 
+
+Tools and Supplies needed: \
+[Soldering Iron and Solder](https://amzn.to/45RzHBJ) \
+[1.5v to 3.0v button style Rumble Motor with pre-applied adhesive](https://amzn.to/46cKkik) \
+[Spugder tool](https://amzn.to/44XeXXX) or [Plastic pry tool](https://amzn.to/3r4AnF3) \
+[Philips Screwdriver #1](https://amzn.to/3RltNVb) \
+[90% or higher Isopropyl Alcohol](https://amzn.to/3sW1N0f) \
+Clean cotton swab \
+Clean microfiber cloth or clean paper towel
+
+Optional: \
+Retrogamecorps approved workmat
+
+Instructions:
+
+1. Make sure you remove all sd cards from the unit.
+2. Using your philips screwdriver #1, remove the 4 screws from the back of the unit.  Go slow to make sure you don't strip the screws.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_151855_resized.jpg?raw=true)
+3. Take your spugder or plastic pry tool and starting at the top of the unit near the L or R shoulder button, start slightly pry the case open. 
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_152220_resized.jpg?raw=true)
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_152315_resized.jpg?raw=true)
+  - It's highly recommended that you use a plastic spugder or plastic pry tool as to not damage the case of the unit.
+  - Go slow as you open the unit slide the pry tool around the seam to undo the clips instead of prying it open to minimize on damaging the case.
+  - Also be ware that there are 3 wires (1 for the battery, and 1 for each speaker) that are connected to the back case of the unit.
+4. Once you've loosened the back panel of the unit, unplug the speakers plugs and battery plug from the board and carefully lay the front half of the unit, screen down on a microfiber cloth or clean towel.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_153334_resized.jpg?raw=true)
+6. Locate the rumble motor connection points as shown in the picture below.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_152757_resized.jpg?raw=true)
+7. Verify that the rumble motor is functional using a 1.5v battery (AA or AAA battery will do).  Connect the red (positive) wire to the positive end of the battery and the blue (negative) wire to the negative end of the battery.  The rumble motor should vibrate.  If not, verify your battery is good and if it is, you need another rumble motor.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_160721_resized.jpg?raw=true)
+8. Turn on your soldering iron and set the temperature to about 325 degrees celsius.
+9. Once you've confirmed that your rumble motor is in good working order, make sure the wires are no more than an inch long from the end of the motor to the tip of the wires.  This is to ensure you have sufficient wire to connect and mount the motor but not too much left over.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_161430_resized.jpg?raw=true)
+10. Make sure you've stripped the ends of both wires of the rumble motor and tinned the tips with solder.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_161627_resized.jpg?raw=true)
+11. Take your clean cotton swab and moisten it with some of your 90% or higher isopropyl alcohol.  Clean the motor mounting position with it and let it dry.  Should take no more than few seconds or so to dry.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_153201_resized.jpg?raw=true)
+12. Solder the wires of the rumble motor to the board as shown in the picture below.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_161853_resized.jpg?raw=true)
+13. Remove the adhesive backing from your rumble motor and fasten it to the mount location similar to as shown in the picture below.
+![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_162005_resized.jpg?raw=true)
+14. Press and hold on the rumble motor on the location for at least 30 seconds to ensure the motor is sufficiently fastened.
+15. Reconnect the speakers and the battery and close the unit.
+17. Verify rumble works by going to Options>Advanced section and press a on Controller Tester.  While in the controller tester, press L3 and R3 buttons together and the motor should vibrate to confirm functionality.
+
+If it does, you're now done and job well done!  If not, reopen the unit and check that you soldered the wires of the rumble motor correctly and that they did not come loose from the board or the rumble motor.
+
+
+Special thanks to kane159 from the [RGH Discord](https://discord.gg/retro-game-handhelds-529983248114122762) for the testing and confirming that this mod works.
