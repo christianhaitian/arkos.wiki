@@ -657,9 +657,9 @@ Instructions:
 ![](https://github.com/christianhaitian/arkos/blob/main/pics/rgb30/20230913_162005_resized.jpg?raw=true)
 14. Press and hold on the rumble motor on the location for at least 30 seconds to ensure the motor is sufficiently fastened.
 15. Reconnect the speakers and the battery and close the unit.
-17. Enable the rumble motor from the Emulationstation start menu>Advanced section.
+17. Verify rumble works by going to Options>Advanced section and press a on Controller Tester.  While in the controller tester, press L3 and R3 buttons together and the motor should vibrate to confirm functionality.
 
-It should vibrate for about half a second and stop.  If it does, you're now done and job well done!  If not, reopen the unit and check that you soldered the wires of the rumble motor correctly and that they did not come loose from the board or the rumble motor.
+If it does, you're now done and job well done!  If not, reopen the unit and check that you soldered the wires of the rumble motor correctly and that they did not come loose from the board or the rumble motor.
 
 
 Special thanks to kane159 from the [RGH Discord](https://discord.gg/retro-game-handhelds-529983248114122762) for the testing and confirming that this mod works.
