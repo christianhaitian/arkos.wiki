@@ -270,6 +270,15 @@ Notes: In order to use prboom, you'll need prboom.wad in the `/roms/doom` folder
 For information on additional doom loading capabilities (such as mods and deh files), check [here](https://github.com/plaidman/rgb10max/wiki/doom-loader) \
 You can load IWADs using .doom files.  See [here](https://github.com/plaidman/rgb10max/wiki/doom-loader#format-of-doom-files-in-romsdoom) for more info.
 
+### Dragon32/64
+Emulators: [standalone(XRoar)](https://www.6809.org.uk/xroar/) \
+Rom Folder: dragon32 \
+Extensions: .bin .BIN .cas .CAS .ccc .CCC .dsk .DSK .rom .ROM .wav .WAV .zip .ZIP \
+Bios: d32.rom (or d64.rom for Dragon 64)
+
+Notes:
+- you can create own mappings for each game.  Just create a controls subfolder within the roms/dragon32 (roms2/dragon32 for 2 sd card setups) folder and create a text file named exactly similar to game name but with a .gptk extension.  See https://raw.githubusercontent.com/christianhaitian/arkos/main/mvem%20pics/mvem.gptk for an example of how to setup the structure of this file.  Unused gamepad keys should be commented out with \" like the start key is in the example .gptk file linked in the previous sentence.  To enable keyboard mode for the emulator, insert #keyboard mode at the top of the file.  To enable mouse mode, insert #mouse mode at the top of the file.
+
 ### Dreamcast
 Emulator: (**[lr-flycast](https://docs.libretro.com/library/flycast/)**) lr-flycast_xtreme lr-reicast_xtreme [retrorun](https://github.com/christianhaitian/retrorun-go2) [retrorun32](https://github.com/christianhaitian/retrorun-go2) \
 Rom Folder: dreamcast \
