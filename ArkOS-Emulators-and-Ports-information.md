@@ -753,7 +753,7 @@ Bios: STBIOS.bin \
 Notes: For multi-cart Sufami Turbo games, you must first run each game individually to create sram files for them. Then the multi-link will function correctly.  See [Libretro’s documentation](https://docs.libretro.com/library/snes9x/#bs-x-and-sufami-turbo) for more info.
 
 ### Super Cassette Vision
-Emulator: [emuscv](https://gitlab.com/MaaaX-EmuSCV/libretro-emuscv) \
+Emulator: [lr-emuscv](https://gitlab.com/MaaaX-EmuSCV/libretro-emuscv) \
 Rom Folder: scv \
 Extensions: .0 .bin .BIN .cart .CART .rom .ROM .zip .ZIP \
 Bios: upd7801g.s01 (MD5: 635a978fd40db9a18ee44eff449fc126) \
