@@ -1,5 +1,7 @@
 <H1 align="center">
-Welcome to the ArkOS wiki </H1>
+ATTENTION! dArkOS has replaced ArkOS.  ArkOS will no longer be maintained effective immediately.  The ArkOS repository will be maintained for historical purposes only.  Thank you for your support!</H1>
+
+For more information on dArkOS, go to [https://github.com/christianhaitian/dArkOS/wiki](https://github.com/christianhaitian/dArkOS/wiki)
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=RC72LJ4SSERSU)
 
